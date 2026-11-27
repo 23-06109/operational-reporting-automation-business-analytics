@@ -76,7 +76,7 @@ Microsoft Excel, Power Query, Power BI, DAX, and CSV files.
 
 The committed workbook, report, screenshot, and findings can also be reviewed directly without refreshing the data.
 
-[Portfolio overview](https://github.com/23-06109#selected-projects)
+[Portfolio overview](https://github.com/23-06109#portfolio)
 
 ## Work with me
 
